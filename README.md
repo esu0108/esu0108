@@ -17,6 +17,15 @@ AI & Machine Learning — Local LLMs, speech recognition, voice interaction
 <img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=7&i=c,cpp,lua,godot,ts,python,matlab,blender" />
 
 
+## 💻 Featured Project
+
+### [ne — C++20 Game Engine](https://github.com/esu0108/ne)
+
+A modular game engine built with C++20 and DirectX 12.
+
+[![ne Editor](https://raw.githubusercontent.com/esu0108/ne/main/docs/images/editor.png)](https://github.com/esu0108/ne)
+
+
 ## 📚 Currently Exploring
 
 Advanced real-time rendering techniques
